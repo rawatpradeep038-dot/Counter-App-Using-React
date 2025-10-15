@@ -20,6 +20,10 @@ It has two grey buttons — **"+"** and **"−"**, and the counter value **never
 - Clean and minimal UI
 
 ---
+## project demo
+<p align="center">
+  <img src="assets/demo.gif" alt="Counter App Demo" width="800"/>
+</p>
 
 
 
