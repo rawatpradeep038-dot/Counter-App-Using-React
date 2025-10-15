@@ -1,6 +1,6 @@
 #  React Counter App
 
-A simple and beginner-friendly **React Counter App** built using **HTML, CSS, and React (via CDN)**.  
+A simple and beginner-friendly **React Counter App** built using **HTML, CSS, and React **.  
 It has two grey buttons — **"+"** and **"−"**, and the counter value **never goes below 0**.
 
 ---
@@ -15,9 +15,8 @@ It has two grey buttons — **"+"** and **"−"**, and the counter value **never
 ##  Features
 - Increment and Decrement functionality  
 - Prevents counter from going below zero  
-- Simple grey button styling  
-- No Node.js setup required (works directly in browser)  
-- Clean and minimal UI
+- Simple grey button styling   
+- Clean and minimal 
 
 ---
 ## project demo
